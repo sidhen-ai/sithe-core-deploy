@@ -2,7 +2,7 @@
 
 > **Not maintained (last change 2025-09).** Superseded: sithe-core no longer
 > runs as a self-hosted Docker container. It runs as a worker started by the
-> SIDHEN platform, and a SIDHEN device runs its services through cairn-shell.
+> SIDHEN platform, and a SIDHEN device runs its services through cairn-frame.
 > Nothing in the current SIDHEN deployment uses this repository. Kept for
 > history; do not use it for new installs.
 
