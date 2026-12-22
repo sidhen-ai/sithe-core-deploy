@@ -5,6 +5,7 @@ the applicable project instructions and the documents it references.
 
 Preserve the installer’s maintenance status. Do not publish or change any release as part of a documentation update.
 
+<!-- PUBLIC-GUIDANCE:BEGIN -->
 ## Core logic diagrams
 
 For any addition or change to core logic, update the English Mermaid block
@@ -17,3 +18,4 @@ implementation and link the public diagram in the review when available.
 
 Keep private repository links, internal names, credentials, personal data
 and infrastructure details out of public files and reviews.
+<!-- PUBLIC-GUIDANCE:END -->
